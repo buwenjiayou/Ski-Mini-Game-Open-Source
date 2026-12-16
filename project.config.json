@@ -1,0 +1,14 @@
+{
+  "description": "天空之境微信小游戏",
+  "compileType": "game",
+  "miniprogramRoot": "minigame/",
+  "appid": "touristappid",
+  "projectname": "sky-realm",
+  "libVersion": "latest",
+  "setting": {
+    "es6": false,
+    "minified": true,
+    "urlCheck": true,
+    "uploadWithSourceMap": false
+  }
+}

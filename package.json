@@ -1,0 +1,35 @@
+{
+  "name": "ski-mini-game",
+  "version": "1.0.0",
+  "description": "天空之境 (Sky Realm), an endless downhill ski game in one HTML file.",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://game.buwen.homes/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buwenjiayou/Ski-Mini-Game-Open-Source.git"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "check": "node tools/check-native.js && node tools/check-adventure.js && node tools/check-terrain.js && node tools/check-multiplayer.js",
+    "motion": "node tools/motion/run.js",
+    "start": "node build.js && node tools/serve.js",
+    "build:xhs": "node tools/build-xhs.js",
+    "dev:cloud": "npm run build && cf dev",
+    "deploy:cloud": "npm run build && cf deploy",
+    "check:cloud": "npm run build && cf build",
+    "build:wechat": "node tools/build-wechat.js"
+  },
+  "engines": {
+    "node": "^22.23.0 || ^24.22.0 || ^26.12.0"
+  },
+  "dependencies": {
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.5",
+    "cf": "1.0.0-rc.6",
+    "esbuild": "0.28.2",
+    "vite": "8.3.8"
+  }
+}
