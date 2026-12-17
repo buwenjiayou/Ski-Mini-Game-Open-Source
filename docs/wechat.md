@@ -12,11 +12,9 @@
 
 ## 2. 下载并构建
 
-安装 Git 和 Node.js 22.23.x，再在终端执行以下命令。已下载源码的读者可从仓库根目录直接执行 `npm ci`。
+按 [README 的快速开始](../README.md#快速开始) 安装 Git 和 Node.js 22.23.x，并克隆仓库。在仓库根目录运行以下命令。
 
 ```sh
-git clone https://github.com/buwenjiayou/Ski-Mini-Game-Open-Source.git
-cd Ski-Mini-Game-Open-Source
 npm ci
 npm run build:wechat
 node --check minigame/engine.js

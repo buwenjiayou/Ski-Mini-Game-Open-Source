@@ -1,0 +1,35 @@
+name: 报告问题
+description: 报告网页版或微信小游戏的故障及卡顿
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 运行平台
+      options:
+        - 网页版
+        - 微信开发者工具
+        - 微信小游戏 · iOS
+        - 微信小游戏 · Android
+        - 同时影响网页和微信
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤和结果
+      description: 写出进入的赛道或页面、实际结果和预期结果。固定地点的问题可附上雪山编号。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 版本和设备
+      description: 填写提交号或游戏版本、系统、设备和浏览器或微信版本。网页版可附上 WebGPU 或 WebGL2。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或日志
+      description: 如有截图、录屏或错误信息，分享前请遮盖账户资料、AppID 和邀请链接。

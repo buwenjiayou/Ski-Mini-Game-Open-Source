@@ -1,0 +1,22 @@
+name: 建议改进
+description: 提议新玩法、跨端改进或教程补充
+title: "[建议] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及范围
+      options:
+        - 网页版
+        - 微信小游戏
+        - 两端共用玩法
+        - 教程与部署
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 想完成什么
+      description: 描述使用场景、遇到的障碍和期望的体验。教程建议可附现有页面链接。
+    validations:
+      required: true

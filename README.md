@@ -1,8 +1,8 @@
 # 天空之境 · Sky Realm
 
-**冲出雪山断坡，开伞落回雪道，再用喷气背包加速。** 《天空之境》在 Huisky 的《雪迹 · Cold Smoke》基础上扩展了网页玩法。可以在长白山练习滑行，也可以计时穿圈、躲避棕熊，或邀请好友并排出发。 [上游仓库](https://github.com/huiskylabs/cold-smoke)
+《天空之境》是一款 3D 滑雪游戏，也是一套从网页改造到微信发布的教学源码。两端共用雪山、滑行物理和玩法逻辑，分别提供浏览器界面和微信 Canvas 界面。项目基于 Huisky 的《雪迹 · Cold Smoke》。 [上游仓库](https://github.com/huiskylabs/cold-smoke)
 
-**[在线体验 · game.buwen.homes](https://game.buwen.homes/)** · [快速开始](#快速开始) · [微信小游戏教程](docs/wechat.md) · [网站部署教程](docs/web-deploy.md) · [来源与许可](#来源与许可)
+**[在线试玩](https://game.buwen.homes/)** · [本地运行](#快速开始) · [微信小游戏发布](docs/wechat.md) · [网页改造](docs/web-customization.md) · [网页部署](docs/web-deploy.md)
 
 微信内搜索「天空之境」可体验已发布的小游戏。网页支持 2–4 人好友联机，微信小游戏包含入门、专业、棕熊追逐和计时挑战，可在包内离线运行。
 
@@ -11,8 +11,8 @@
 安装 **Node.js 22.23.x**、npm 和 Git。在终端运行以下命令。
 
 ```sh
-git clone https://github.com/buwenjiayou/Ski-Mini-Game-Open-Source.git
-cd Ski-Mini-Game-Open-Source
+git clone https://github.com/buwenjiayou/sky-realm.git
+cd sky-realm
 npm ci
 npm start
 ```
@@ -22,6 +22,7 @@ npm start
 | 目标 | 从仓库根目录开始 |
 | --- | --- |
 | 做自己的微信小游戏 | 运行 `npm run build:wechat`，在微信开发者工具里以「小游戏」导入仓库根目录。教程覆盖注册自己的小游戏、配置 AppID、真机扫码、上传、审核和发布。 [微信小游戏全流程](docs/wechat.md) |
+| 改造网页版 | 先修改大厅标题和加载画面，再尝试调整两端共用的喷气技能。 [网页改造教程](docs/web-customization.md) |
 | 部署单人网页版 | 运行 `npm run build`，将生成的 `dist/index.html` 放进静态站点。 [静态网站部署](docs/web-deploy.md#静态部署单人版) |
 | 部署带好友联机的网站 | 用 Cloudflare Worker 同时提供游戏页面和 WebSocket，给自己的域名配置 HTTPS。教程覆盖本地联机测试、首次部署、绑定域名、更新与回滚。 [Cloudflare Workers 部署](docs/web-deploy.md#在-cloudflare-workers-部署好友联机) |
 
